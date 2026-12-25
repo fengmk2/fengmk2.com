@@ -445,6 +445,32 @@ export default function HomePage() {
               />
             </a>
           </p>
+
+          <h2>第一届 NodeParty（2011）</h2>
+          <p>
+            2011 年 4 月 16 日，北京 BetaCafe，CNode 社区举办了第一次 NodeParty。
+            我在现场分享了「Node Web 开发实战」。
+          </p>
+          <p>
+            <a href="/images/nodeparty-2011-04-16.jpg" target="_blank" rel="noopener noreferrer">
+              <img
+                src="/images/nodeparty-2011-04-16.jpg"
+                width={1600}
+                height={1200}
+                style={{ width: "100%", height: "auto" }}
+                loading="lazy"
+                decoding="async"
+                alt="2011 年 4 月 16 日北京第一届 NodeParty，CNode 社区志愿者合影"
+              />
+            </a>
+          </p>
+          <p>
+            第一届 NodeParty 的 CNode 社区志愿者合影（我在最右边）。相关回顾：{" "}
+            <a href="https://speakerdeck.com/fengmk2/node-dot-js-zai-a-li-ba-ba-de-zhe-xie-nian">
+              Node.js 在阿里巴巴的这些年
+            </a>
+            。
+          </p>
         </div>
 
         <div id="footer">
