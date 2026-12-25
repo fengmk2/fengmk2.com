@@ -1,12 +1,10 @@
-import type { Props } from "./[...slug].server.ts";
+import type { ErrorPageProps } from "@void/react";
 
-export default function NotFoundPage({ path }: Props) {
+export default function NotFoundPage({ error }: ErrorPageProps) {
   return (
     <main style={{ margin: "0 auto", maxWidth: 640, padding: "4rem 1.5rem" }}>
       <h1>404 Not Found</h1>
-      <p>
-        The page <code>{path}</code> does not exist.
-      </p>
+      <p>{error.message}</p>
       <p>
         <a href="/">Back to home</a>
       </p>

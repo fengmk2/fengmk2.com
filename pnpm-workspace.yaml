@@ -1,8 +1,9 @@
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@0.2.4
-  vite-plus: 0.2.4
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.5000
+  vite-plus: 1.12.0
 overrides:
-  vite: "catalog:"
+  vite@*: "catalog:"
+  vitest@*: 5.1.2
 peerDependencyRules:
   allowAny:
     - vite

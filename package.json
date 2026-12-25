@@ -17,25 +17,26 @@
   },
   "dependencies": {
     "@nkzw/stack": "^2.3.2",
-    "@void/react": "^1.1.12",
-    "react": "^19.2.7",
-    "react-dom": "^19.2.7",
-    "react-error-boundary": "^6.1.2",
-    "void": "^1.1.12",
-    "void-blog": "^0.1.0"
+    "@void/react": "^1.20.0",
+    "hono": "^5.0.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-error-boundary": "^6.1.7",
+    "void": "^1.20.0",
+    "void-blog": "^1.2.0"
   },
   "devDependencies": {
     "@mdx-js/mdx": "^3.1.1",
     "@mdx-js/rollup": "^3.1.1",
-    "@tailwindcss/vite": "^4.3.1",
-    "@types/node": "^25.9.3",
-    "@types/react": "^19.2.17",
-    "@types/react-dom": "^19.2.3",
-    "subset-font": "^2.5.0",
-    "tailwindcss": "^4.3.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "subset-font": "^2.10.0",
+    "tailwindcss": "^4.3.5",
     "vite": "catalog:",
     "vite-plus": "catalog:",
-    "wrangler": "^4.151.1"
+    "wrangler": "^4.177.0"
   },
   "packageManager": "pnpm@10.33.0"
 }
